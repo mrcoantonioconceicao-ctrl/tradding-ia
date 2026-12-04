@@ -1,0 +1,6 @@
+{
+  "name": "Smart Rust Trading — Nolan Testnet",
+  "description": "Autonomous algorithmic trading console ported from smart-rust-trading with cascading vault accounting, AES-256-GCM encrypted order ledger, quantitative indicators, SecurityGuard validation, and deterministic AST rule engine running in Testnet mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
